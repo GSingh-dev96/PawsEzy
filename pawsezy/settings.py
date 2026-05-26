@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'core_app',
 ]
 
 MIDDLEWARE = [
@@ -78,7 +79,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'pawsezy_db',             
         'USER': 'root',                   
-        'PASSWORD': 'your_password_here', 
+        'PASSWORD': 'pawsadmin7707@@', 
         'HOST': '127.0.0.1',
         'PORT': '3306',
         'OPTIONS': {
