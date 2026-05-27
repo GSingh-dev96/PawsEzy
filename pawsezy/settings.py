@@ -77,9 +77,9 @@ WSGI_APPLICATION = 'pawsezy.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'pawsezy_db',             
-        'USER': 'root',                   
-        'PASSWORD': 'pawsadmin7707@@', 
+        'NAME': 'pawsezy_db',
+        'USER': 'root',
+        'PASSWORD': 'savyhunny7707@@',
         'HOST': '127.0.0.1',
         'PORT': '3306',
         'OPTIONS': {
